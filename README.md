@@ -1,26 +1,55 @@
 # EMS-AI-DSS
-AI-Driven Emergency Medical Services Decision Support System for Resource Optimization and Emergency Response Enhancement.
+
+An adaptive AI-driven Decision Support System (DSS) for Emergency Medical Services (EMS) operations.
 
 ## Overview
 
-This project aims to develop an intelligent decision support system for Emergency Medical Services (EMS) by integrating dispatch, triage, and patient care data into a unified framework capable of supporting real-time operational decision-making.
+This research project aims to develop a unified intelligent operational framework by integrating:
 
-## Research Vision
+- Computer-Aided Dispatch (CAD)
+- Priority Dispatch System (ProQA)
+- Electronic Patient Care Reports (ePCR)
 
-The project explores the integration of:
+The framework leverages Artificial Intelligence (AI) and Complex Systems methodologies to support:
 
-- Computer Aided Dispatch (CAD)
-- Priority Dispatch / ProQA
-- Electronic Patient Care Records (ePCR)
+- Real-time operational analysis
+- Adaptive decision-making
+- Dynamic resource allocation
+- EMS deployment optimization
+- Emergency response performance improvement
+
+## Research Objectives
+
+- Integrate EMS operational data sources into a unified architecture.
+- Develop AI-driven risk assessment models.
+- Predict operational demand and resource utilization.
+- Optimize ambulance deployment and response strategies.
+- Enhance situational awareness for emergency managers.
+
+## Expected Outcomes
+
+- Intelligent EMS Decision Support System
+- AI-based Resource Optimization Models
+- Real-Time Operational Dashboard
+- Predictive Analytics Framework
+- Prototype for Future EMS Digital Transformation
+
+## Technologies
+
+- Python
+- Machine Learning
 - Artificial Intelligence
+- Data Analytics
+- GIS Integration
+- Dashboard Development
+- Complex Adaptive Systems
 
-## Objectives
+## Research Status
 
-- Improve resource allocation
-- Reduce response time
-- Support operational decision-making
-- Enhance EMS efficiency
+Initial Research Repository – PhD Research Preparation (2026)
 
-## Current Status
+## Author
 
-Prototype Development Phase
+Ahmed Sharrah
+PhD Research Candidate
+Arizona State University (Prospective)
